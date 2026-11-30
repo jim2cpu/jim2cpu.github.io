@@ -26,7 +26,7 @@ It also lets me integrate deep expertise without bogging down the human subject 
 ![](/images/turn-based-content-generation.png)
 </div>
 
-A few honest caveats, because there always are.
+A few important things to remember...
 
 The thinking is still mine. Turns do not replace judgement, and the review step is real work. If I stop paying attention for a couple of turns, I get a confident pile of nothing that reads beautifully.
 
