@@ -18,7 +18,8 @@ layout: default
       <div class="hero__text">
         <p class="hero__eyebrow">Stardate <span data-stardate>{{ site.time | date: "%Y.%j" }}</span> &middot; Halifax, Nova Scotia</p>
         <h1 class="hero__title">{{ page.hero_title | default: site.title }}</h1>
-        {% if page.hero_lede %}<p class="hero__lede">{{ page.hero_lede }}</p>{% endif %}
+        <p class="prompt-line"><span class="ps1">jim@enterprise:~$</span> <span class="cmd">whoami</span></p>
+        {% if page.hero_lede %}<p class="hero__lede"><span class="js-type">{{ page.hero_lede }}</span><span class="cursor" aria-hidden="true"></span></p>{% endif %}
         <div class="hero__cta">
           <a class="btn btn-primary" href="{{ '/year-archive/' | relative_url }}">Read the log</a>
           <a class="btn btn-ghost" href="{{ '/about/' | relative_url }}">About me</a>
@@ -32,6 +33,8 @@ layout: default
     </div>
   </div>
 </section>
+
+<script src="{{ '/assets/js/type-lede.js' | relative_url }}"></script>
 
 <section class="home-section">
   <div class="wrapper">
