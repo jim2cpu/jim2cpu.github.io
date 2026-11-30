@@ -489,3 +489,35 @@ input[type="search"].search-input { box-sizing: border-box; max-width: 100%; }
 @media screen {
   .resume-print-head { display: none; }
 }
+
+
+/* ---- Home hero: Linux prompt + typed lede (issue #12) ------
+   The prompt line and the typed lede are the "Linux moment" on the landing
+   page. The lede text is server-rendered in full, so no-JS visitors, crawlers
+   and reduced-motion users always see the whole sentence; the script only
+   animates it. The cursor is hidden unless the script is running. */
+.prompt-line {
+  font-family: var(--mono);
+  font-size: .9rem;
+  letter-spacing: .01em;
+  color: var(--ink-faint);
+  margin: 0 0 .7rem;
+}
+.prompt-line .ps1 { color: var(--accent); white-space: nowrap; }
+.prompt-line .cmd { color: var(--ink); }
+
+.cursor {
+  display: none;
+  width: .58em; height: 1.02em;
+  background: var(--accent);
+  vertical-align: -.14em;
+}
+html.js-type .cursor {
+  display: inline-block;
+  animation: blink 1.05s steps(1) infinite;
+}
+.hero__lede .cursor { transform: translateY(.08em); }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  html.js-type .cursor { animation: none; }
+}
