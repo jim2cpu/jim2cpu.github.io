@@ -1,6 +1,6 @@
 ---
 title: 'The Value of an Idea'
-date: 2026-12-15
+date: 2026-12-14
 permalink: /posts/2026/12/the-value-of-an-idea/
 tags:
   - technology
