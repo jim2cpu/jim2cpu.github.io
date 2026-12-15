@@ -7,7 +7,7 @@ tags:
   - life
 ---
 
-A philosophical debate I've had over the years has been -- what's more valuable, the idea, or the ability to execute on it? I have always been on "Team Execute" on this one because to me, ideas were a dime a dozen. Having the capability (and force of will) to execute and deliver on an idea was the magic sauce. This was the differentiator that left dreamers in the dust of the doers. 
+A philosophical debate I've had over the years has been -- what's more valuable, the idea, or the ability to execute on it? I have always been on "Team Execute" on this one because to me, ideas were a dime a dozen. Having the capability (and force of will) to execute and deliver on an idea was what mattered. This was the differentiator that left dreamers in the dust of the doers. 
 
 AI is making me rethink my position on this.
 
