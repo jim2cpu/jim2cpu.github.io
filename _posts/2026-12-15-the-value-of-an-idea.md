@@ -17,7 +17,7 @@ AI is making me rethink my position on this.
 
 Take this simple website, for example. When I stood this up using Github Pages, I was looking for something clean and minimalistic and I stumbled on [Academic Pages](https://github.com/academicpages/academicpages.github.io). Absolutely met the need, but it was pretty basic and bland. It didn't even have a search capability for crying out loud.
 
-Then, I start playing with [Hermes Agent](https://portal.nousresearch.com). Then, I decide I want a local git repo to be the source of truth for jimkirk.org (which I mirror to GitHub), so I deploy [Forgejo](https://forgejo.org). These get scaffolded together.
+Then, I start playing with [Hermes Agent](https://portal.nousresearch.com). Then, I decide I want a local git repo to be the source of truth for jimkirk.org (which I mirror to GitHub), so I deploy [Forgejo](https://forgejo.org). These (and so much more) get scaffolded together.
 
 Then, I'm literally sitting in a Hotel lobby in Pennsylvania chatting with Hermes on Discord about projects we should take on together and I mention this idea of taking jimkirk.org up a notch. My name is Jim Kirk... the design should really be leaning into Star Trek, no? But I've also been a Linux geek dating back to the 90s... I wonder how we could work that into the equation?
 
