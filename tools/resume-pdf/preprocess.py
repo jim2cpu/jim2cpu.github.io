@@ -50,13 +50,18 @@ def group_roles(body):
 
     A unit is one role: the employer line (only on the first role at that
     employer), the role line with its dates, the intro paragraph and the
-    bullets. The print stylesheet keeps a unit off a page boundary, which is
-    what stops a company name sitting alone at the foot of a page.
+    bullets. Inside the unit the employer line and the role line with its
+    dates are grouped again into .job__head, which never breaks: that is what
+    stops a company name sitting alone at the foot of a page. The rest of the
+    entry may break, because a resume that refuses to break anywhere inside an
+    entry wastes a third of a page at every boundary it cannot fill.
     """
-    state = {"open": False, "has_role": False, "sections": 0, "roles": 0}
+    state = {"open": False, "head": False, "has_role": False,
+             "sections": 0, "roles": 0}
 
     def classify(block):
         out = []
+        is_role = False
         if block.startswith(CONTINUED):
             # the link out to the early-career page is a note on the section, not
             # part of the last role: close the open unit so a page break can fall
@@ -76,17 +81,31 @@ def group_roles(body):
             state["roles"] += 1
             state["open"] = True
             state["has_role"] = False
+            out.append('<div class="job__head">')
+            state["head"] = True
         elif ROLE.match(block) and state["open"]:
+            is_role = True
             if state["has_role"]:
                 # a further role at the same employer: its own unit
+                if state["head"]:
+                    out.append("</div>")
+                    state["head"] = False
                 out.append("</div>")
                 out.append('<div class="job__role">')
                 state["roles"] += 1
+                out.append('<div class="job__head">')
+                state["head"] = True
             state["has_role"] = True
         out.append(block.strip())
+        if is_role and state["head"]:
+            # the employer and role lines travel together, the body does not
+            out.append("</div>")
+            state["head"] = False
         return "\n".join(out)
 
     body = rebuild(body, classify)
+    if state["head"]:
+        body += "\n</div>"
     if state["open"]:
         body += "\n</div>"
     if state["sections"]:

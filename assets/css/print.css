@@ -29,7 +29,7 @@
 /* ---- page box: Letter, 15mm sides, name and page number in the footer ---- */
 @page {
   size: Letter;
-  margin: 12mm 15mm 14mm 15mm;
+  margin: 10mm 13.5mm 10mm 13.5mm;
 
   @bottom-left {
     content: string(docname);
@@ -84,8 +84,8 @@ body {
 
 body {
   font-family: "Inter", Arial, Helvetica, "Liberation Sans", sans-serif;
-  font-size: 9.8pt;
-  line-height: 1.24;
+  font-size: 9.2pt;
+  line-height: 1.16;
   margin: 0;
   padding: 0;
 }
@@ -187,7 +187,7 @@ body {
   color: #6b6b6b;
   border-bottom: 0 !important;
   padding: 0 !important;
-  margin: 18pt 0 3pt !important;
+  margin: 11pt 0 2.5pt !important;
   break-after: avoid;
   break-inside: avoid;
 }
@@ -198,7 +198,7 @@ body {
   width: 58px;
   height: 2pt;
   background: #ff9f1c;
-  margin: 0 0 9pt !important;
+  margin: 0 0 7pt !important;
 }
 
 /* ---- body copy ---- */
@@ -207,17 +207,17 @@ body {
   color: #111111;
 }
 .archive p {
-  margin: 0 0 5pt;
+  margin: 0 0 3.6pt;
   break-inside: avoid;
   orphans: 2;
   widows: 2;
 }
 .archive ul {
-  margin: 0 0 7pt;
+  margin: 0 0 4.5pt;
   padding-left: 13pt;
 }
 .archive li {
-  margin: 0 0 2.5pt;
+  margin: 0 0 1.4pt;
   break-inside: avoid;
 }
 .archive a {
@@ -250,10 +250,23 @@ body {
 /* ---- work experience: one block per role, so a page break never strands a
         company name at the foot of a page ---- */
 section.job {
-  margin: 0 0 7.5pt;
+  margin: 0 0 4.5pt;
+}
+/* the employer line and the role line never split, but the body of an entry
+   may, so a page boundary can fall inside an entry instead of wasting the rest
+   of a page. orphans/widows keep at least two lines either side of the break. */
+.job__head {
+  break-inside: avoid;
 }
 .job__role {
-  break-inside: avoid;
+  break-inside: auto;
+}
+/* .archive p keeps paragraphs whole; inside an entry the intro may break, or a
+   page boundary still cannot fall anywhere but between two paragraphs. */
+section.job .job__role > p {
+  break-inside: auto;
+  orphans: 2;
+  widows: 2;
 }
 section.job > .job__role:last-child {
   margin-bottom: 0;
@@ -276,8 +289,10 @@ section.job > .job__role:last-child {
 .job-continued a,
 .job-continued a:visited {
   color: #111111 !important;
-  text-decoration: none !important;
-  border-bottom: 1pt solid #ff9f1c;
+  text-decoration: underline !important;
+  text-decoration-color: #ff9f1c !important;
+  text-decoration-thickness: 1.2pt !important;
+  text-underline-offset: 2pt;
 }
 
 /* index form: small caps label with the amber // tick, then the role titles */
