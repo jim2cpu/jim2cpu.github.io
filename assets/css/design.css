@@ -207,6 +207,7 @@ hr { border: 0; border-top: 1px solid var(--line-soft); }
   color: #f3f6fb; margin: 0 0 1.2rem; text-wrap: balance;
 }
 .hero__lede {
+  display: grid;
   font-family: var(--serif);
   font-style: normal;
   font-size: clamp(1.06rem, 1.55vw, 1.24rem);
@@ -215,6 +216,12 @@ hr { border: 0; border-top: 1px solid var(--line-soft); }
   max-width: 30rem;
   margin: 0 0 2rem;
 }
+/* The typed line and an invisible copy of the full sentence share one grid
+   cell, so the paragraph keeps its final height while the script reveals the
+   text and nothing below it moves (issue #16). */
+.hero__lede > * { grid-area: 1 / 1; }
+.hero__lede-inner { position: relative; }
+.hero__lede-sizer { visibility: hidden; pointer-events: none; user-select: none; }
 .hero__cta { display: flex; gap: .8rem; flex-wrap: wrap; }
 
 /* hero portrait medallion */
@@ -516,6 +523,8 @@ html.js-type .cursor {
   display: inline-block;
   animation: blink 1.05s steps(1) infinite;
 }
+/* Solid while characters are landing; the blink belongs to the idle prompt. */
+html.js-type .hero__lede.is-typing .cursor { animation: none; opacity: 1; }
 .hero__lede .cursor { transform: translateY(.08em); }
 @keyframes blink { 50% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
