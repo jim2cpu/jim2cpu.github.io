@@ -252,9 +252,39 @@ body {
 section.job {
   margin: 0 0 7.5pt;
 }
+/* the employer line and the role line never split, but the body of an entry
+   may, so a page boundary can fall inside an entry instead of wasting the rest
+   of a page. orphans/widows keep at least two lines either side of the break. */
+.job__head {
+  break-inside: avoid;
+}
 .job__role {
   break-inside: avoid;
 }
 section.job > .job__role:last-child {
   margin-bottom: 0;
 }
+
+
+/* ---- work experience: the link out to the early-career page ----
+   The PDF keeps the hyperlink annotation, but a reader looking at the printed
+   page has to see that it is a link, so the anchor text carries an amber
+   underline and no URL is printed beside it. */
+.job-continued {
+  margin: 9pt 0 0;
+  padding-top: 6pt;
+  border-top: .5pt solid #d8d8d8;
+  font-size: 9.1pt;
+  color: #555555;
+  break-inside: avoid;
+}
+.job-continued p { margin: 0; }
+.job-continued a,
+.job-continued a:visited {
+  color: #111111 !important;
+  text-decoration: underline !important;
+  text-decoration-color: #ff9f1c !important;
+  text-decoration-thickness: 1.2pt !important;
+  text-underline-offset: 2pt;
+}
+

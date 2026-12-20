@@ -530,3 +530,28 @@ html.js-type .hero__lede.is-typing .cursor { animation: none; opacity: 1; }
 @media (prefers-reduced-motion: reduce) {
   html.js-type .cursor { animation: none; }
 }
+
+
+/* ---- Work experience: the pointer to the early-career page ------------
+   The resume closes the work experience with a link to the roles held before
+   2006, so the executive resume stays two pages and the detail is one click
+   away. One sentence in the resume's own voice: nothing added to look at,
+   and it reads as a caption on the section. */
+.job-continued {
+  margin: 2rem 0 0;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--line);
+  font-size: .96rem;
+  line-height: 1.55;
+  color: var(--ink-dim);
+}
+.job-continued p { margin: 0; }
+.job-continued a,
+.job-continued a:link,
+.job-continued a:visited {
+  color: var(--accent-ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent-soft);
+}
+.job-continued a:hover { color: #fff; border-bottom-color: var(--accent); }
+

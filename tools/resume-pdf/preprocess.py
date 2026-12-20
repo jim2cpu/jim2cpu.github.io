@@ -24,7 +24,9 @@ import sys
 
 COMPANY = re.compile(r'<p>\s*<a href="[^"]+">\s*<strong>', re.S)
 ROLE = re.compile(r'<p>\s*<strong>', re.S)
-BLOCK = re.compile(r"<p>.*?</p>|<ul>.*?</ul>", re.S)
+BLOCK = re.compile(r"<p>.*?</p>|<ul>.*?</ul>"
+                   r"|<div class=\"job-continued[^\"]*\">.*?</div>", re.S)
+CONTINUED = '<div class="job-continued'
 
 
 def rebuild(text, classify):
@@ -48,14 +50,27 @@ def group_roles(body):
 
     A unit is one role: the employer line (only on the first role at that
     employer), the role line with its dates, the intro paragraph and the
-    bullets. The print stylesheet keeps a unit off a page boundary, which is
-    what stops a company name sitting alone at the foot of a page.
+    bullets. Inside the unit the employer line and the role line with its
+    dates are grouped again into .job__head, which never breaks: that is what
+    stops a company name sitting alone at the foot of a page. The rest of the
+    entry may break, because a resume that refuses to break anywhere inside an
+    entry wastes a third of a page at every boundary it cannot fill.
     """
-    state = {"open": False, "has_role": False, "sections": 0, "roles": 0}
+    state = {"open": False, "head": False, "has_role": False,
+             "sections": 0, "roles": 0}
 
     def classify(block):
         out = []
-        if COMPANY.match(block):
+        is_role = False
+        if block.startswith(CONTINUED):
+            # the link out to the early-career page is a note on the section, not
+            # part of the last role: close the open unit so a page break can fall
+            # between them instead of dragging both to the next page
+            if state["open"]:
+                out.append("</div>")
+                state["open"] = False
+            state["has_role"] = False
+        elif COMPANY.match(block):
             if state["open"]:
                 out.append("</div>")
             if state["sections"]:
@@ -66,17 +81,31 @@ def group_roles(body):
             state["roles"] += 1
             state["open"] = True
             state["has_role"] = False
+            out.append('<div class="job__head">')
+            state["head"] = True
         elif ROLE.match(block) and state["open"]:
+            is_role = True
             if state["has_role"]:
                 # a further role at the same employer: its own unit
+                if state["head"]:
+                    out.append("</div>")
+                    state["head"] = False
                 out.append("</div>")
                 out.append('<div class="job__role">')
                 state["roles"] += 1
+                out.append('<div class="job__head">')
+                state["head"] = True
             state["has_role"] = True
         out.append(block.strip())
+        if is_role and state["head"]:
+            # the employer and role lines travel together, the body does not
+            out.append("</div>")
+            state["head"] = False
         return "\n".join(out)
 
     body = rebuild(body, classify)
+    if state["head"]:
+        body += "\n</div>"
     if state["open"]:
         body += "\n</div>"
     if state["sections"]:
@@ -103,6 +132,24 @@ def localise_urls(html, base_url):
     html = re.sub(r'\b(href|src)="/(?!/)', lambda m: '%s="%s' % (m.group(1), root), html)
     html = re.sub(r'\b(href|src)=\'/(?!/)', lambda m: "%s='%s" % (m.group(1), root), html)
     return html
+
+
+def publicise_links(html, base_url, site="https://jimkirk.org"):
+    """A PDF travels on its own, so a site-relative link has to become a public URL.
+
+    localise_urls turns `/early-career/` into the renderer's own file:// mount,
+    which is right for assets and useless in a link a reader will click. Only
+    anchors are rewritten, and only their href: the stylesheet and image hrefs
+    must keep pointing at the renderer's mount or the PDF renders unstyled (it
+    once pulled the live site's print.css over the network this way).
+    """
+    root = base_url.rstrip("/") + "/"
+    site = site.rstrip("/") + "/"
+
+    def fix(tag):
+        return tag.group(0).replace('href="' + root, 'href="' + site, 1)
+
+    return re.sub(r"<a\b[^>]*>", fix, html)
 
 
 def set_metadata(html):
@@ -135,6 +182,7 @@ def main():
     html, sections, roles = group_work_experience(html)
     base_url = args.base_url or "file://" + os.path.abspath(args.site_dir)
     html = localise_urls(html, base_url)
+    html = publicise_links(html, base_url)
     html = set_metadata(html)
 
     with open(args.out_html, "w", encoding="utf-8") as fh:

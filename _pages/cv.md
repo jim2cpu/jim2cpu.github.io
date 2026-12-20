@@ -108,25 +108,9 @@ Requested to take on additional responsibility for 11 months by adding the Servi
 
 Selected to build and manage the first OPS IT Service Desk location in St. Catharines. Recruited and managed 50 staff across a variety of roles including conducting performance reviews and career development.
 
-**IT Security Lead**  
-*March 2004 to August 2006*
-
-Selected to build an operational IT security function for the Ministry of Transportation. Responsible for the management of security infrastructure and processes. Led forensic investigations and supported Freedom of Information Act requests.
-
-**Technical Support Analyst**  
-*April 2003 to February 2004*
-
-Responsible for providing technical support services to approximately 5,000 Ministry of Transportation customers.
-
-**Incident Coordinator**  
-*November 2001 to March 2003*
-
-Responsible for coordinating response to high priority incidents affecting government networks, systems, and life-critical applications.
-
-**Technical Support Analyst**  
-*November 2000 to October 2001*
-
-Responsible for providing technical support services to approximately 30,000 Ministry of Public Safety & Security customers. 
+<div class="job-continued" markdown="1">
+Individual contributor roles are described on [my early career page](/early-career/).
+</div>
 
 ## Education, Qualifications, & Memberships
 ---
@@ -139,8 +123,4 @@ Business Administration Program
 
 **ITIL Expert Designation** (2009-2013)
 
-**HDI Support Center Director Certification** (2010)
-
 **Board Director**, Atlantic Canada Organization of Research Networks (2016-2021)
-
-**Member**, Cybersecurity Advisory Committee, Canada's National Research & Education Network (2020-2021)
