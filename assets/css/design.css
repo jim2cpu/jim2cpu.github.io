@@ -530,3 +530,49 @@ html.js-type .hero__lede.is-typing .cursor { animation: none; opacity: 1; }
 @media (prefers-reduced-motion: reduce) {
   html.js-type .cursor { animation: none; }
 }
+
+
+/* ---- Work experience: the pointer to the early-career page ------------
+   The resume closes the work experience with a link to the roles held before
+   2006, so the executive resume stays two pages and the detail is one click
+   away. Two treatments were built for review: a plain sentence
+   (.job-continued) and a labelled index (.job-continued--index). */
+.job-continued {
+  margin: 2rem 0 0;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--line);
+  font-size: .96rem;
+  line-height: 1.55;
+  color: var(--ink-dim);
+}
+.job-continued p { margin: 0; }
+.job-continued a,
+.job-continued a:link,
+.job-continued a:visited {
+  color: var(--accent-ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent-soft);
+}
+.job-continued a:hover { color: #fff; border-bottom-color: var(--accent); }
+
+/* index form: mono label with the site's // tick, then the role titles */
+.job-continued--index { display: grid; gap: .5rem; }
+.job-continued--index .job-continued__label {
+  font-family: var(--mono);
+  font-size: .7rem;
+  font-weight: 400;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin: 0;
+}
+.job-continued--index .job-continued__label::before { content: "// "; color: var(--accent); }
+.job-continued--index .job-continued__roles {
+  font-family: var(--mono);
+  font-size: .82rem;
+  letter-spacing: .01em;
+  color: var(--ink-dim);
+  margin: 0;
+}
+.job-continued__roles span + span::before { content: " / "; color: var(--ink-faint); }
+.job-continued--index .job-continued__go { font-size: .92rem; }

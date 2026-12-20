@@ -24,7 +24,9 @@ import sys
 
 COMPANY = re.compile(r'<p>\s*<a href="[^"]+">\s*<strong>', re.S)
 ROLE = re.compile(r'<p>\s*<strong>', re.S)
-BLOCK = re.compile(r"<p>.*?</p>|<ul>.*?</ul>", re.S)
+BLOCK = re.compile(r"<p>.*?</p>|<ul>.*?</ul>"
+                   r"|<div class=\"job-continued[^\"]*\">.*?</div>", re.S)
+CONTINUED = '<div class="job-continued'
 
 
 def rebuild(text, classify):
@@ -55,7 +57,15 @@ def group_roles(body):
 
     def classify(block):
         out = []
-        if COMPANY.match(block):
+        if block.startswith(CONTINUED):
+            # the link out to the early-career page is a note on the section, not
+            # part of the last role: close the open unit so a page break can fall
+            # between them instead of dragging both to the next page
+            if state["open"]:
+                out.append("</div>")
+                state["open"] = False
+            state["has_role"] = False
+        elif COMPANY.match(block):
             if state["open"]:
                 out.append("</div>")
             if state["sections"]:
