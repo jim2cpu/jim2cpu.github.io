@@ -134,6 +134,24 @@ def localise_urls(html, base_url):
     return html
 
 
+def publicise_links(html, base_url, site="https://jimkirk.org"):
+    """A PDF travels on its own, so a site-relative link has to become a public URL.
+
+    localise_urls turns `/early-career/` into the renderer's own file:// mount,
+    which is right for assets and useless in a link a reader will click. Only
+    anchors are rewritten, and only their href: the stylesheet and image hrefs
+    must keep pointing at the renderer's mount or the PDF renders unstyled (it
+    once pulled the live site's print.css over the network this way).
+    """
+    root = base_url.rstrip("/") + "/"
+    site = site.rstrip("/") + "/"
+
+    def fix(tag):
+        return tag.group(0).replace('href="' + root, 'href="' + site, 1)
+
+    return re.sub(r"<a\b[^>]*>", fix, html)
+
+
 def set_metadata(html):
     html = re.sub(r"<title>.*?</title>", "<title>Jim Kirk - Resume</title>", html,
                   count=1, flags=re.S)
@@ -164,6 +182,7 @@ def main():
     html, sections, roles = group_work_experience(html)
     base_url = args.base_url or "file://" + os.path.abspath(args.site_dir)
     html = localise_urls(html, base_url)
+    html = publicise_links(html, base_url)
     html = set_metadata(html)
 
     with open(args.out_html, "w", encoding="utf-8") as fh:
