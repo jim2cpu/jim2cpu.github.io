@@ -9,7 +9,7 @@ author_profile: false
 
 {% include resume-print-head.html %}
 
-<p class="log-lead">Technical positions held before 2006. Managerial and Executive impact is described on <a href="/cv/">my resume</a>.</p>
+<p class="log-lead">Individual contributor roles held before 2006.</p>
 
 ## Work Experience
 ---

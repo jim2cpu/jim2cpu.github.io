@@ -109,7 +109,7 @@ Requested to take on additional responsibility for 11 months by adding the Servi
 Selected to build and manage the first OPS IT Service Desk location in St. Catharines. Recruited and managed 50 staff across a variety of roles including conducting performance reviews and career development.
 
 <div class="job-continued" markdown="1">
-Early technical roles are available on [my early career page](/early-career/).
+Individual contributor roles are described on [my early career page](/early-career/).
 </div>
 
 ## Education, Qualifications, & Memberships
