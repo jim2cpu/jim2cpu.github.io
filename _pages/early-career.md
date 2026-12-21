@@ -24,7 +24,7 @@ Selected to build an operational IT security function for the Ministry of Transp
 **Technical Support Analyst**  
 *April 2003 to February 2004*
 
-Responsible for providing technical support services to approximately 5,000 Ministry of Transportation customers.
+Responsible for providing technical support to approximately 5,000 Ministry of Transportation customers across a Microsoft-centric estate of Windows NT and 2000 desktops and laptops, BlackBerry devices, and Active Directory account management.
 
 **Incident Coordinator**  
 *November 2001 to March 2003*
@@ -34,4 +34,4 @@ Coordinated response to high priority incidents affecting government networks, s
 **Technical Support Analyst**  
 *November 2000 to October 2001*
 
-Responsible for providing technical support services to approximately 30,000 Ministry of Public Safety & Security customers.
+Responsible for providing technical support to approximately 30,000 Ministry of Public Safety & Security customers, with Active Directory account management across a Microsoft-centric estate of Windows NT and 2000 desktops and laptops.
