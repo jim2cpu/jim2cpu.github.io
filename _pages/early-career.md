@@ -19,7 +19,7 @@ author_profile: false
 **IT Security Lead**  
 *March 2004 to August 2006*
 
-Selected to build an operational IT security function for the Ministry of Transportation. Responsible for the management of security infrastructure and processes. Led forensic investigations and supported Freedom of Information Act requests.
+Selected to build an operational IT security function for the Ministry of Transportation. Owned the security infrastructure and processes, including enterprise patch management through Microsoft SMS and Patchlink Update and the anti-virus infrastructure, McAfee at the time. Conducted forensic investigations and supported Freedom of Information Act requests. Led incident response through the major worm outbreaks of the period, Blaster and Sasser among them.
 
 **Technical Support Analyst**  
 *April 2003 to February 2004*
@@ -29,7 +29,7 @@ Responsible for providing technical support services to approximately 5,000 Mini
 **Incident Coordinator**  
 *November 2001 to March 2003*
 
-Responsible for coordinating response to high priority incidents affecting government networks, systems, and life-critical applications.
+Coordinated response to high priority incidents affecting government networks, systems, and life-critical applications. Ran the war room, drove vendor escalations, notified stakeholders, and authored the briefing notes.
 
 **Technical Support Analyst**  
 *November 2000 to October 2001*
