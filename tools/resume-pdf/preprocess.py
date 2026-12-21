@@ -142,12 +142,33 @@ def publicise_links(html, base_url, site="https://jimkirk.org"):
     anchors are rewritten, and only their href: the stylesheet and image hrefs
     must keep pointing at the renderer's mount or the PDF renders unstyled (it
     once pulled the live site's print.css over the network this way).
+
+    Every anchor that stays inside the site, whether it arrived relative or
+    already absolute, is tagged .site-link, so print.css can give all of them
+    the same amber underline. The treatment follows the link, not the section
+    it happens to sit in.
     """
     root = base_url.rstrip("/") + "/"
-    site = site.rstrip("/") + "/"
+    site_base = site.rstrip("/") + "/"
 
     def fix(tag):
-        return tag.group(0).replace('href="' + root, 'href="' + site, 1)
+        markup = tag.group(0)
+        found = re.search(r'href="([^"]*)"', markup)
+        if not found:
+            return markup
+        href = found.group(1)
+        if href.startswith(root):
+            markup = markup.replace(
+                'href="' + href + '"',
+                'href="' + site_base + href[len(root):] + '"', 1)
+        elif not href.startswith(site_base):
+            return markup
+        # Anchor stays inside the site, so it gets the amber underline in print.
+        if 'class="' in markup:
+            markup = markup.replace('class="', 'class="site-link ', 1)
+        else:
+            markup = markup.replace("<a", '<a class="site-link"', 1)
+        return markup
 
     return re.sub(r"<a\b[^>]*>", fix, html)
 

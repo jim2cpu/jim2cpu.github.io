@@ -266,10 +266,22 @@ section.job > .job__role:last-child {
 }
 
 
-/* ---- work experience: the link out to the early-career page ----
+/* ---- links between pages on this site ----
    The PDF keeps the hyperlink annotation, but a reader looking at the printed
-   page has to see that it is a link, so the anchor text carries an amber
-   underline and no URL is printed beside it. */
+   page has to see that it is a link: every anchor that points at another page
+   on jimkirk.org carries an amber underline and no URL is printed beside it.
+   preprocess.py tags those anchors .site-link, so the treatment follows the
+   link, not the section it sits in. */
+a.site-link,
+a.site-link:visited {
+  color: #111111 !important;
+  text-decoration: underline !important;
+  text-decoration-color: #ff9f1c !important;
+  text-decoration-thickness: 1.2pt !important;
+  text-underline-offset: 2pt;
+}
+
+/* ---- work experience: the link out to the early-career page ---- */
 .job-continued {
   margin: 9pt 0 0;
   padding-top: 6pt;
@@ -279,12 +291,5 @@ section.job > .job__role:last-child {
   break-inside: avoid;
 }
 .job-continued p { margin: 0; }
-.job-continued a,
-.job-continued a:visited {
-  color: #111111 !important;
-  text-decoration: underline !important;
-  text-decoration-color: #ff9f1c !important;
-  text-decoration-thickness: 1.2pt !important;
-  text-underline-offset: 2pt;
-}
+
 
