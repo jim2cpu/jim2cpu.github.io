@@ -11,8 +11,9 @@ layout: compress
     {% include head/custom.html %}
   </head>
 
-  <body>
+  <body{% if page.url == '/cv/' or page.url == '/early-career/' %} class="resume-print"{% endif %}>
 
+    <a class="skip-link" href="{% if page.layout == 'home' %}#main-content{% else %}#main{% endif %}">Skip to content</a>
     {% include browser-upgrade.html %}
     {% include masthead.html %}
 

@@ -98,7 +98,9 @@ body {
 .page__share,
 .notice,
 .greedy-nav,
-.resume-download {
+.resume-download,
+.skip-link,
+.hero__sky {
   display: none !important;
 }
 
@@ -167,9 +169,25 @@ body {
   margin: 4pt 0 0;
 }
 
-/* ---- the page's own H1 is the site title; the header block replaces it ---- */
-.page__title {
+/* ---- on resume pages the header block replaces the page's own H1 ---- */
+body.resume-print .page__title {
   display: none !important;
+}
+body:not(.resume-print) .page__title {
+  color: #111111 !important;
+  padding-top: 0 !important;
+  margin-bottom: 10pt;
+}
+body:not(.resume-print) .page__title::before {
+  display: none !important;
+}
+.hero {
+  background: #ffffff !important;
+  min-height: auto !important;
+  border-bottom: 1pt solid #c8c8c8;
+}
+.hero__title {
+  color: #111111 !important;
 }
 
 /* ---- section headings ----
