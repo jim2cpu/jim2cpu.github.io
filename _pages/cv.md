@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Technology Executive"
+seo_title: "Resume"
 permalink: /cv/
 author_profile: false
 redirect_from:
