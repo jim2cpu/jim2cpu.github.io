@@ -555,3 +555,47 @@ html.js-type .hero__lede.is-typing .cursor { animation: none; opacity: 1; }
 }
 .job-continued a:hover { color: #fff; border-bottom-color: var(--accent); }
 
+/* ---- Inline SVG icons (replaces Font Awesome & Academicons) ----------- */
+.jk-icon {
+  display: inline-block;
+  width: 1.15em;
+  height: 1.15em;
+  vertical-align: -0.2em;
+  flex-shrink: 0;
+  box-sizing: content-box;
+}
+.author__urls .jk-icon {
+  width: 1.3em;
+  height: 1.3em;
+  vertical-align: -0.25em;
+}
+.jk-icon.icon-pad-right {
+  padding-right: 0;
+  margin-right: 0.45em;
+}
+
+/* ---- Pure-CSS sticky footer & smooth scroll (replaces jQuery plugins) -- */
+html {
+  scroll-padding-top: 4.5rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+@media screen {
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 0 !important;
+  }
+  #main {
+    width: 100%;
+    margin-bottom: 3rem;
+  }
+  .page__footer {
+    position: static !important;
+    float: none !important;
+    margin-top: auto !important;
+  }
+}
+
