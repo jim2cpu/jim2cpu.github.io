@@ -26,7 +26,7 @@ redirect_from:
 <h2 class="archive__subtitle">Work Samples</h2>
 <ul class="doc-list">
   <li><a href="/files/IT-Planning-Governance-Conceptual-Model.pdf">ITRG: IT Governance Conceptual Model for Municipal Government</a></li>
-  <li><a href="/files/Shared%20Services%20&amp;%20Funding%20Model%20Diagram%20-%20Healthcare.pdf">ITRG: Shared Services &amp; Funding Model Diagram</a></li>
+  <li><a href="/files/Shared%20Services%20%26%20Funding%20Model%20Diagram%20-%20Healthcare.pdf">ITRG: Shared Services &amp; Funding Model Diagram</a></li>
   <li><a href="/files/90-day-assessment-090916.pdf">NSCC: 90 Day Assessment for Chief Financial Officer</a></li>
   <li><a href="/files/2020-annual-report-to-board.pdf">NSCC: 2020 Annual Report to Finance, Audit &amp; Risk Committee of the Board</a></li>
   <li><a href="/files/public-wifi-executive-brief-090115.pdf">HRM: Public Wi-Fi Executive Brief</a></li>
