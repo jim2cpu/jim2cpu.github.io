@@ -4,6 +4,7 @@ layout: default
 
 {% include base_path %}
 
+<main id="main-content">
 <section class="hero" aria-label="Introduction">
   <div class="hero__sky" aria-hidden="true">
     <div class="hero__stars"></div>
@@ -19,7 +20,7 @@ layout: default
         <p class="hero__eyebrow">Stardate <span data-stardate>{{ site.time | date: "%Y.%j" }}</span> &middot; Halifax, Nova Scotia</p>
         <h1 class="hero__title">{{ page.hero_title | default: site.title }}</h1>
         <p class="prompt-line"><span class="ps1">jim@enterprise:~$</span> <span class="cmd">whoami</span></p>
-        {% if page.hero_lede %}<p class="hero__lede"><span class="hero__lede-inner"><span class="js-type">{{ page.hero_lede }}</span><span class="cursor" aria-hidden="true"></span></span><span class="hero__lede-sizer" aria-hidden="true">{{ page.hero_lede }}</span></p>{% endif %}
+        {% if page.hero_lede %}<p class="hero__lede"><span class="sr-only">{{ page.hero_lede }}</span><span class="hero__lede-inner" aria-hidden="true"><span class="js-type">{{ page.hero_lede }}</span><span class="cursor"></span></span><span class="hero__lede-sizer" aria-hidden="true">{{ page.hero_lede }}</span></p>{% endif %}
         <div class="hero__cta">
           <a class="btn btn-primary" href="{{ '/year-archive/' | relative_url }}">Read the log</a>
           <a class="btn btn-ghost" href="{{ '/about/' | relative_url }}">About me</a>
@@ -27,7 +28,7 @@ layout: default
       </div>
       <div class="hero__portrait-wrap">
         <div class="hero__portrait-frame">
-          <img class="hero__portrait" src="{{ '/images/profile.jpg' | relative_url }}" alt="{{ site.author.name }}">
+          <img class="hero__portrait" src="{{ '/images/profile.jpg' | relative_url }}" alt="{{ site.author.name }}" width="760" height="760" fetchpriority="high" decoding="async">
         </div>
       </div>
     </div>
@@ -53,3 +54,4 @@ layout: default
     <p class="log-more"><a href="{{ '/year-archive/' | relative_url }}">All entries &rarr;</a></p>
   </div>
 </section>
+</main>
