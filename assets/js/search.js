@@ -144,12 +144,18 @@
     shown.forEach(function (entry) {
       var p = entry.item;
       var snippet = makeSnippet(p, terms);
+      var meta = esc(p.date);
+      if (p.tags) {
+        var tagsL = p.tags.toLowerCase();
+        var tagHit = terms.some(function (t) { return tagsL.indexOf(t) !== -1; });
+        if (tagHit) meta += ' &middot; ' + highlight(p.tags, terms);
+      }
       var li = document.createElement('li');
       li.className = 'search-result';
       li.innerHTML =
         '<a href="' + esc(p.url) + '">' +
         '<span class="search-result__title">' + highlight(p.title, terms) + '</span>' +
-        '<span class="search-result__meta">' + esc(p.date) + '</span>' +
+        '<span class="search-result__meta">' + meta + '</span>' +
         '<span class="search-result__excerpt">' + highlight(snippet, terms) + '</span>' +
         '</a>';
       frag.appendChild(li);

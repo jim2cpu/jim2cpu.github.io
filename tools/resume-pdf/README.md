@@ -22,6 +22,8 @@ at `https://jimkirk.org/resume.pdf`.
 3. WeasyPrint (`minidocks/weasyprint`) prints the page with
    `assets/css/print.css`, which forces the light theme, hides the site chrome
    and sets up Letter pages, section rules and the footer.
+4. Logs the rendered PDF page count. Set `MAX_PAGES=<n>` to fail before
+   overwriting the output file if the resume unexpectedly overflows `<n>` pages.
 
 `SOURCE_DATE_EPOCH` is pinned to the last non-merge commit that touched
 `_pages/cv.md`, so the same resume always renders byte-identical and a merge

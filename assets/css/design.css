@@ -299,10 +299,13 @@ html.trek-more .section-label::before { content: "// "; color: var(--accent); op
 .hero__portrait-wrap { animation-delay: .12s; }
 
 /* ---- buttons ----------------------------------------------- */
+.btn, .btn--primary, .page__content a.btn, .page__content a.btn:hover {
+  text-decoration: none;
+}
 .btn, .btn--primary {
   display: inline-block; padding: .72rem 1.35rem; border-radius: 999px;
   font-family: var(--display); font-size: .95rem; font-weight: 600; letter-spacing: .02em;
-  text-decoration: none; border: 1px solid transparent;
+  border: 1px solid transparent;
   transition: transform .15s ease, background .15s ease, color .15s ease, border-color .15s ease;
 }
 .btn-primary, .btn--primary { background: var(--accent); color: #17120a !important; box-shadow: 0 6px 24px var(--accent-glow); }

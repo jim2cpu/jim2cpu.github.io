@@ -27,7 +27,7 @@ permalink: /search.json
   {%- if p.url == "/cv/" -%}{%- assign page_tags = "resume cv executive leadership experience" -%}{%- endif -%}
   {%- if p.url == "/early-career/" -%}{%- assign page_tags = "resume cv early career ops" -%}{%- endif -%}
   {%- if p.url == "/portfolio/" -%}{%- assign page_tags = "portfolio samples feedback assessments" -%}{%- endif -%}
-  {%- if p.url == "/about/" -%}{%- assign page_tags = "about bio halifax" -%}{%- endif -%}
+  {%- if p.url == "/about/" -%}{%- assign page_tags = "about bio nova scotia" -%}{%- endif -%}
   {
     "title": {{ p.title | jsonify }},
     "url": {{ p.url | relative_url | jsonify }},
