@@ -1,5 +1,5 @@
 {
-  "name": "Captain's Log — Jim Kirk",
+  "name": "Captain's Log - Jim Kirk",
   "short_name": "Captain's Log",
   "start_url": "/",
   "display": "browser",
@@ -12,7 +12,7 @@
       "type": "image/png"
     },
     {
-      "src": "/images/favicon-512x512.png",
+      "src": "/images/favicon-300x300.png",
       "sizes": "300x300",
       "type": "image/png"
     }
