@@ -153,19 +153,21 @@ def publicise_links(html, base_url, site="https://jimkirk.org"):
 
     def fix(tag):
         markup = tag.group(0)
-        found = re.search(r'href="([^"]*)"', markup)
+        found = re.search(r"""href=(["'])([^"']*)\1""", markup)
         if not found:
             return markup
-        href = found.group(1)
+        quote, href = found.group(1), found.group(2)
         if href.startswith(root):
             markup = markup.replace(
-                'href="' + href + '"',
-                'href="' + site_base + href[len(root):] + '"', 1)
+                "href=" + quote + href + quote,
+                "href=" + quote + site_base + href[len(root):] + quote, 1)
         elif not href.startswith(site_base):
             return markup
         # Anchor stays inside the site, so it gets the amber underline in print.
-        if 'class="' in markup:
-            markup = markup.replace('class="', 'class="site-link ', 1)
+        cls = re.search(r"""class=(["'])""", markup)
+        if cls:
+            cq = cls.group(1)
+            markup = markup.replace("class=" + cq, "class=" + cq + "site-link ", 1)
         else:
             markup = markup.replace("<a", '<a class="site-link"', 1)
         return markup

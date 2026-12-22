@@ -58,5 +58,24 @@ docker run --rm -e "SOURCE_DATE_EPOCH=$EPOCH" -v "$OUT":/out "$WEASY_IMAGE" \
   -m print --optimize-images \
   /out/cv/resume-print.html /out/resume.pdf
 
+PAGES="$(python3 - "$OUT/resume.pdf" <<'PY'
+import re, sys, zlib
+data = open(sys.argv[1], "rb").read()
+counts = [int(n) for n in re.findall(rb"/Type\s*/Pages\b[^>]*?/Count\s+(\d+)", data)]
+if not counts:
+    for m in re.finditer(rb"stream\r?\n(.*?)\r?\nendstream", data, re.S):
+        try:
+            dec = zlib.decompress(m.group(1))
+        except Exception:
+            continue
+        counts.extend(int(n) for n in re.findall(rb"/Type\s*/Pages\b[^>]*?/Count\s+(\d+)", dec))
+print(max(counts) if counts else "?")
+PY
+)"
+if [ -n "${MAX_PAGES:-}" ] && [ "$PAGES" != "?" ] && [ "$PAGES" -gt "$MAX_PAGES" ]; then
+  echo "ERROR: $OUT/resume.pdf has $PAGES pages (MAX_PAGES=$MAX_PAGES); not overwriting $OUT_PDF" >&2
+  exit 1
+fi
+
 cp "$OUT/resume.pdf" "$OUT_PDF"
-echo "== wrote $OUT_PDF ($(stat -c%s "$OUT_PDF") bytes)"
+echo "== wrote $OUT_PDF ($(stat -c%s "$OUT_PDF") bytes, $PAGES pages)"
