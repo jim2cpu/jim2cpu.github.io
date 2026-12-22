@@ -556,7 +556,7 @@ html.js-type .hero__lede.is-typing .cursor { animation: none; opacity: 1; }
 .job-continued a:hover { color: #fff; border-bottom-color: var(--accent); }
 
 /* ---- Inline SVG icons (replaces Font Awesome & Academicons) ----------- */
-.icon {
+.jk-icon {
   display: inline-block;
   width: 1em;
   height: 1em;
@@ -564,7 +564,7 @@ html.js-type .hero__lede.is-typing .cursor { animation: none; opacity: 1; }
   flex-shrink: 0;
   box-sizing: content-box;
 }
-.icon.icon-pad-right {
+.jk-icon.icon-pad-right {
   padding-right: 0;
   margin-right: 0.45em;
 }
