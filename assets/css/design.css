@@ -509,6 +509,7 @@ input[type="search"].search-input { box-sizing: border-box; max-width: 100%; }
 .search-result a:hover .search-result__title { color: var(--accent-ink); }
 .search-result__meta { display: block; font-family: var(--mono); font-size: .74rem; color: var(--ink-faint); margin: .15rem 0; }
 .search-result__excerpt { display: block; color: var(--ink-dim); font-size: .92rem; line-height: 1.5; }
+.search-result mark { background: var(--accent-soft); color: var(--accent-ink); padding: 0 .18em; border-radius: 3px; }
 
 /* nav consistency + search icon */
 .masthead__menu-item a { font-family: var(--sans); }

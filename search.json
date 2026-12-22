@@ -2,14 +2,39 @@
 layout: null
 permalink: /search.json
 ---
+{%- assign indexed_urls = "/about/|/cv/|/early-career/|/portfolio/" | split: "|" -%}
+{%- assign extra_pages = site.pages | where_exp: "p", "indexed_urls contains p.url" -%}
+{%- capture inc_base -%}{% raw %}{% include base_path %}{% endraw %}{%- endcapture -%}
+{%- capture inc_head -%}{% raw %}{% include resume-print-head.html %}{% endraw %}{%- endcapture -%}
 [
 {% for post in site.posts %}
   {
     "title": {{ post.title | jsonify }},
     "url": {{ post.url | relative_url | jsonify }},
     "date": {{ post.date | date: "%B %-d, %Y" | jsonify }},
+    "tags": {{ post.tags | join: " " | jsonify }},
     "excerpt": {{ post.excerpt | strip_html | normalize_whitespace | truncate: 220 | jsonify }},
-    "body": {{ post.content | strip_html | normalize_whitespace | truncate: 2000 | jsonify }}
+    "body": {{ post.content | strip_html | normalize_whitespace | truncate: 2400 | jsonify }}
+  }{% unless forloop.last and extra_pages.size == 0 %},{% endunless %}
+{% endfor %}
+{% for p in extra_pages %}
+  {%- assign clean_body = p.content | remove: inc_base | remove: inc_head -%}
+  {%- if clean_body contains "<!-- /resume-print-head -->" -%}
+    {%- assign clean_body = clean_body | split: "<!-- /resume-print-head -->" | last -%}
+  {%- endif -%}
+  {%- assign clean_body = clean_body | markdownify | strip_html | normalize_whitespace -%}
+  {%- assign page_tags = "" -%}
+  {%- if p.url == "/cv/" -%}{%- assign page_tags = "resume cv executive leadership experience" -%}{%- endif -%}
+  {%- if p.url == "/early-career/" -%}{%- assign page_tags = "resume cv early career ops" -%}{%- endif -%}
+  {%- if p.url == "/portfolio/" -%}{%- assign page_tags = "portfolio samples feedback assessments" -%}{%- endif -%}
+  {%- if p.url == "/about/" -%}{%- assign page_tags = "about bio halifax" -%}{%- endif -%}
+  {
+    "title": {{ p.title | jsonify }},
+    "url": {{ p.url | relative_url | jsonify }},
+    "date": "Page",
+    "tags": {{ page_tags | jsonify }},
+    "excerpt": {{ clean_body | truncate: 220 | jsonify }},
+    "body": {{ clean_body | truncate: 2400 | jsonify }}
   }{% unless forloop.last %},{% endunless %}
 {% endfor %}
 ]
