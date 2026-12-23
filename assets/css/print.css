@@ -287,10 +287,25 @@ body:not(.resume-print) .page__title::before {
   color: #666666;
 }
 .job__head p > em,
-.job__role li > em {
+.job__role li > em,
+.job__role li > p > em {
   float: right;
   font-size: 9.1pt;
   color: #666666;
+}
+.job__role li > p:first-child {
+  margin: 0 0 3pt;
+}
+.job__role li > p:first-child::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+.job__role li > p:last-child {
+  margin: 0 0 5pt;
+}
+.job__role li:last-child > p:last-child {
+  margin-bottom: 0;
 }
 
 /* ---- work experience: explicit vertical rhythm (2pt employer->role,

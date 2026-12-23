@@ -522,6 +522,8 @@ th, td { border-color: var(--line-soft) !important; }
 .archive hr { border-top: 1px solid var(--line-soft); }
 .page__content ul { margin-left: 1.1rem; }
 .page__content li { margin-bottom: .35rem; }
+.archive li > p:first-child { margin-bottom: .2rem; }
+.archive li > p:last-child { margin-bottom: 0; }
 .page__content strong { color: var(--ink); }
 
 /* responsive */
