@@ -91,23 +91,15 @@ Relocated to Nova Scotia after being selected to drive needed cultural change an
 **Senior Manager, OPS IT Service Desk**  
 *September 2007 to January 2011*
 
-Selected to finalize the build and operation of the Ontario government's enterprise IT Service Desk supporting 68,000 government employees.
-Services delivered at a highly competitive cost of $20 per call by 170 staff out of four geographical locations. Funded by $18M annual operational budget.
+Finalized the build and operation of Ontario's enterprise IT Service Desk supporting 68,000 employees across four locations (170 staff, $18M budget, $20/call). Also tapped to lead two consecutive concurrent interim portfolios:
 
-**Senior Manager, Best Practice Office**  
-*August 2009 to August 2010*
-
-Requested to take on additional responsibility for 12 months by adding our Best Practice Office (35 staff) to existing portfolio while a colleague was away on leave. Responsibility included the implementation, operation and continual improvement of ITSM Best Practices for the Ontario government's 1300 staff infrastructure division. Funded by $5M annual operational budget.
-
-**Senior Manager, Service Order Management**  
-*August 2008 to July 2009*
-
-Requested to take on additional responsibility for 11 months by adding the Service Order Management office to existing portfolio after the departure of a colleague. Responsibility included the operational management of the Order Management function. 10,000 orders processed per month by 100 staff out of three geographical locations. Funded by $10M annual operational budget.
+* **Best Practice Office (Aug 2009 to Aug 2010):** Led 35 staff ($5M budget) advancing ITSM best practices and continual improvement across Ontario's 1,300-staff infrastructure division.
+* **Service Order Management (Aug 2008 to Jul 2009):** Led 100 staff across three locations ($10M budget) processing 10,000 orders per month.
 
 **Manager, OPS IT Service Desk – St. Catharines**  
 *September 2006 to August 2007*
 
-Selected to build and manage the first OPS IT Service Desk location in St. Catharines. Recruited and managed 50 staff across a variety of roles including conducting performance reviews and career development.
+Built and led the first OPS IT Service Desk site in St. Catharines, recruiting and managing 50 staff.
 
 <div class="job-continued" markdown="1">
 Individual contributor roles are described on [my early career page](/early-career/).
