@@ -113,15 +113,13 @@ Selected to build and manage the first OPS IT Service Desk location in St. Catha
 Individual contributor roles are described on [my early career page](/early-career/).
 </div>
 
-## Education, Qualifications, & Memberships
+## Education, Credentials & Governance
 ---
 
-**Computer Training Institute** (1999-2000)  
-Computer/Network Technician Diploma
+**Computer/Network Technician Diploma**, Computer Training Institute (1999-2000)
 
-**St. Francis Xavier University** (1995-1998)  
-Business Administration Program
+**Business Administration Program**, St. Francis Xavier University (1995-1998)
 
-**ITIL Expert Designation** (2009-2013)
+**ITIL Expert Designation**, PeopleCert (2009-2013)
 
 **Board Director**, Atlantic Canada Organization of Research Networks (2016-2021)
