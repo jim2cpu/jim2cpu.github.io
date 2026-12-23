@@ -118,7 +118,7 @@ body {
 .resume-print-head {
   display: table;
   width: 100%;
-  margin: 0 0 10pt;
+  margin: 0 0 11pt;
   padding-bottom: 0;
   /* no rule here: the amber marks under the labels are the only section device
      on the page, and a heavier rule up top competed with them */
@@ -208,12 +208,12 @@ body:not(.resume-print) .page__title::before {
   color: #6b6b6b;
   border-bottom: 0 !important;
   padding: 0 !important;
-  margin: 13pt 0 3pt !important;
+  margin: 15pt 0 3pt !important;
   break-after: avoid;
   break-inside: avoid;
 }
 .resume-print-head + h2:not(.archive__subtitle) {
-  margin-top: 4pt !important;
+  margin-top: 6pt !important;
 }
 /* the markdown "---" under each heading becomes the amber rule */
 .archive h2:not(.archive__subtitle) + hr {
@@ -223,6 +223,7 @@ body:not(.resume-print) .page__title::before {
   height: 2pt;
   background: #ff9f1c;
   margin: 0 0 9pt !important;
+  break-after: avoid;
 }
 
 /* ---- body copy ---- */
@@ -263,7 +264,10 @@ body:not(.resume-print) .page__title::before {
    glance without burning 11 extra lines across the resume. Scoped to
    .job__head so Education line breaks and body italics stay untouched. */
 .job__head > p {
-  margin-bottom: 3pt;
+  margin-bottom: 2pt;
+}
+.job__head > p:last-child {
+  margin-bottom: 4.5pt;
 }
 .job__head > p::after {
   content: "";
@@ -288,18 +292,22 @@ body:not(.resume-print) .page__title::before {
   color: #666666;
 }
 
-/* ---- work experience: keep each employer/role header with its opening lines,
-        while allowing page breaks inside longer entries so Page 1 does not
-        carry a two-inch blank gap at the bottom ---- */
+/* ---- work experience: explicit vertical rhythm (2pt employer->role,
+        4.5pt header->body, 8.5pt between roles, 13.5pt between employers).
+        Zeroing the last child inside each role keeps spacing uniform whether
+        a role ends in a paragraph or a bullet list. ---- */
 section.job {
-  margin: 0 0 7.5pt;
+  margin: 0 0 13.5pt;
 }
 .job__head {
   break-inside: avoid;
   break-after: avoid;
 }
 .job__role {
-  margin: 0 0 6pt;
+  margin: 0 0 8.5pt;
+}
+.job__role > :last-child {
+  margin-bottom: 0;
 }
 section.job > .job__role:last-child {
   margin-bottom: 0;
