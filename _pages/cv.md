@@ -93,8 +93,8 @@ Relocated to Nova Scotia after being selected to drive cultural change and IT se
 
 Finalized the build and operation of Ontario's enterprise IT Service Desk supporting 68,000 employees across four locations (170 staff, $18M budget, $20/call). Also tapped to lead two concurrent interim portfolios:
 
-* **Best Practice Office (August 2009 to August 2010):** Led 35 staff ($5M budget) advancing ITSM best practices and continual improvement across Ontario's 1,300-staff infrastructure division.
-* **Service Order Management (August 2008 to July 2009):** Led 100 staff across three locations ($10M budget) processing 10,000 orders per month.
+* **Best Practice Office** *(August 2009 to August 2010)*: Led 35 staff ($5M budget) advancing ITSM best practices and continual improvement across Ontario's 1,300-staff infrastructure division.
+* **Service Order Management** *(August 2008 to July 2009)*: Led 100 staff across three locations ($10M budget) processing 10,000 orders per month.
 
 **Manager, OPS IT Service Desk – St. Catharines**  
 *September 2006 to August 2007*

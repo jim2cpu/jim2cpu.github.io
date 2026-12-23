@@ -291,6 +291,9 @@ body:not(.resume-print) .page__title::before {
   font-size: 9.1pt;
   color: #666666;
 }
+.job__role li > em {
+  color: #666666;
+}
 
 /* ---- work experience: explicit vertical rhythm (2pt employer->role,
         4.5pt header->body, 8.5pt between roles, 13.5pt between employers).
