@@ -114,29 +114,13 @@ body {
   border: 0 !important;
 }
 
-/* ---- header block: name, title, contact, headshot (print only) ---- */
+/* ---- header block: name, title, contact (print only) ---- */
 .resume-print-head {
-  display: table;
-  width: 100%;
-  margin: 0 0 11pt;
+  margin: 0 0 12pt;
   padding-bottom: 0;
   /* no rule here: the amber marks under the labels are the only section device
      on the page, and a heavier rule up top competed with them */
   border-bottom: 0;
-}
-.resume-print-head__text,
-.resume-print-head__photo {
-  display: table-cell;
-  vertical-align: middle;
-}
-.resume-print-head__photo {
-  width: 1.0in;
-  text-align: right;
-}
-.resume-print-head__photo img {
-  width: .80in;
-  height: .80in;
-  border-radius: 50%;
 }
 .resume-print-head__name {
   font-family: "Inter", Arial, Helvetica, sans-serif;
