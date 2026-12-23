@@ -1,31 +1,3 @@
-{%- assign eyebrow = page.eyebrow -%}
-{%- unless eyebrow -%}
-  {%- if page.collection == 'posts' -%}
-    {%- capture eyebrow -%}<span class="eyebrow-seg">Stardate {{ page.date | date: "%Y.%j" }}</span> &middot; <span class="eyebrow-seg"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time></span>{% if page.read_time %} &middot; <span class="eyebrow-seg">{% include read-time.html %}</span>{% endif %}{% if page.modified %} &middot; <span class="eyebrow-seg">Updated <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%b %-d, %Y" }}</time></span>{% endif %}{%- endcapture -%}
-  {%- elsif page.url == '/year-archive/' -%}
-    {%- capture eyebrow -%}~/log &middot; {{ site.posts.size }} entries{%- endcapture -%}
-  {%- elsif page.url == '/cv/' -%}
-    {%- assign eyebrow = '~/resume' -%}
-  {%- elsif page.url == '/early-career/' -%}
-    {%- assign eyebrow = '~/resume/early-career' -%}
-  {%- elsif page.url == '/portfolio/' -%}
-    {%- assign eyebrow = '~/portfolio' -%}
-  {%- elsif page.url == '/about/' -%}
-    {%- assign eyebrow = '~/about' -%}
-  {%- elsif page.url == '/search/' -%}
-    {%- assign eyebrow = '~/search' -%}
-  {%- elsif page.url == '/tags/' -%}
-    {%- assign eyebrow = '~/log/tags' -%}
-  {%- elsif page.url == '/categories/' -%}
-    {%- assign eyebrow = '~/log/categories' -%}
-  {%- elsif page.url == '/sitemap/' -%}
-    {%- assign eyebrow = '~/sitemap' -%}
-  {%- elsif page.url == '/404.html' -%}
-    {%- assign eyebrow = '~/404' -%}
-  {%- elsif page.url contains '-tweets' -%}
-    {%- assign eyebrow = '~/log/tweets' -%}
-  {%- endif -%}
-{%- endunless -%}
-{%- if eyebrow -%}
-  <p class="page__eyebrow{% if page.collection == 'posts' %} page__eyebrow--post{% endif %}">{{ eyebrow }}</p>
+{%- if page.collection == 'posts' -%}
+  <p class="page__eyebrow page__eyebrow--post"><span class="eyebrow-seg"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time></span>{% if page.read_time %} &middot; <span class="eyebrow-seg">{% include read-time.html %}</span>{% endif %}{% if page.modified %} &middot; <span class="eyebrow-seg">Updated <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%b %-d, %Y" }}</time></span>{% endif %}</p>
 {%- endif -%}
