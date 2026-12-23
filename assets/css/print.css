@@ -286,12 +286,10 @@ body:not(.resume-print) .page__title::before {
   font-size: 9.1pt;
   color: #666666;
 }
-.job__head p > em {
+.job__head p > em,
+.job__role li > em {
   float: right;
   font-size: 9.1pt;
-  color: #666666;
-}
-.job__role li > em {
   color: #666666;
 }
 
