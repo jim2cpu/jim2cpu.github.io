@@ -26,17 +26,11 @@
   src: url("../fonts/inter-700-normal.otf") format("opentype");
 }
 
-/* ---- page box: Letter, 15mm sides, name and page number in the footer ---- */
+/* ---- page box: Letter, 15mm sides, page number in the footer ---- */
 @page {
   size: Letter;
   margin: 12mm 15mm 14mm 15mm;
 
-  @bottom-left {
-    content: string(docname);
-    font-family: "Inter", Arial, Helvetica, sans-serif;
-    font-size: 7.8pt;
-    color: #666;
-  }
   @bottom-right {
     content: "Page " counter(page) " of " counter(pages);
     font-family: "Inter", Arial, Helvetica, sans-serif;
@@ -145,7 +139,6 @@ body {
   border-radius: 50%;
 }
 .resume-print-head__name {
-  string-set: docname content(text);
   font-family: "Inter", Arial, Helvetica, sans-serif;
   font-size: 21pt;
   font-weight: 700;
