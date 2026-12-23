@@ -113,7 +113,7 @@ Selected to build and manage the first OPS IT Service Desk location in St. Catha
 Individual contributor roles are described on [my early career page](/early-career/).
 </div>
 
-## Education, Qualifications, & Memberships
+## Education, Credentials & Governance
 ---
 
 **Computer/Network Technician Diploma**, Computer Training Institute (1999-2000)
