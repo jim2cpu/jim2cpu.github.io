@@ -116,11 +116,9 @@ Individual contributor roles are described on [my early career page](/early-care
 ## Education, Qualifications, & Memberships
 ---
 
-**Computer Training Institute** (1999-2000)  
-Computer/Network Technician Diploma
+**Computer/Network Technician Diploma**, Computer Training Institute (1999-2000)
 
-**St. Francis Xavier University** (1995-1998)  
-Business Administration Program
+**Business Administration Program**, St. Francis Xavier University (1995-1998)
 
 **ITIL Expert Designation** (2009-2013)
 
