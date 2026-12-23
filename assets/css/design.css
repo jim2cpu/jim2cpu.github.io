@@ -387,11 +387,45 @@ th, td { border-color: var(--line-soft) !important; }
    Appended after the core design tokens in design.css.
    ============================================================ */
 
-/* consistent page header */
+/* consistent page header + monospace eyebrow */
+.page__eyebrow {
+  position: relative;
+  padding-top: .95rem;
+  margin: 0 0 .5rem;
+  font-family: var(--mono);
+  font-size: .74rem;
+  letter-spacing: .06em;
+  color: var(--accent);
+  line-height: 1.45;
+}
+.page__eyebrow--post {
+  font-size: .72rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.eyebrow-seg {
+  white-space: nowrap;
+}
+.page__eyebrow::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 44px;
+  height: 2px;
+  background: var(--accent);
+}
 .page__title { position: relative; padding-top: 1.1rem; }
 .page__title::before {
   content: ""; position: absolute; top: 0; left: 0;
   width: 44px; height: 2px; background: var(--accent);
+}
+.page__eyebrow + .page__title {
+  padding-top: 0;
+  margin-top: 0;
+}
+.page__eyebrow + .page__title::before {
+  display: none;
 }
 
 /* lead line used on The Log and Portfolio */
@@ -449,11 +483,35 @@ th, td { border-color: var(--line-soft) !important; }
 .doc-list li { border-bottom: 1px solid var(--line-soft); }
 .doc-list a {
   display: flex; align-items: baseline; gap: .55rem;
-  padding: .55rem 0; color: var(--ink); text-decoration: none; line-height: 1.4;
+  padding: .6rem 0; color: var(--ink); text-decoration: none; line-height: 1.4;
 }
 .doc-list a::before { content: "\2197"; color: var(--accent); font-size: .8em; flex: 0 0 auto; }
 .doc-list a:hover { color: var(--accent-ink); }
 .doc-list a:hover::before { color: var(--accent-ink); }
+.doc-list a[href^="http"]::after,
+.doc-list a[href$=".pdf" i]::after,
+.doc-list a[href$=".png" i]::after,
+.doc-list a[href$=".jpg" i]::after,
+.doc-list a[href$=".jpeg" i]::after {
+  margin-left: auto;
+  flex: 0 0 auto;
+  font-family: var(--mono);
+  font-size: .64rem;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: .1rem .42rem;
+  line-height: 1.35;
+  transition: border-color .15s ease, color .15s ease;
+}
+.doc-list a[href^="http"]::after { content: "ARTICLE"; }
+.doc-list a[href$=".pdf" i]::after { content: "PDF"; }
+.doc-list a[href$=".png" i]::after,
+.doc-list a[href$=".jpg" i]::after,
+.doc-list a[href$=".jpeg" i]::after { content: "IMG"; }
+.doc-list a:hover::after { border-color: var(--accent); color: var(--accent-ink); }
 
 /* resume / CV tightening */
 .page__content h2 { color: var(--ink) !important; }
@@ -511,11 +569,36 @@ input[type="search"].search-input { box-sizing: border-box; max-width: 100%; }
 .search-result__excerpt { display: block; color: var(--ink-dim); font-size: .92rem; line-height: 1.5; }
 .search-result mark { background: var(--accent-soft); color: var(--accent-ink); padding: 0 .18em; border-radius: 3px; }
 
-/* nav consistency + search icon */
+/* nav consistency + search icon + / shortcut badge */
 .masthead__menu-item a { font-family: var(--sans); }
-.masthead__search a { display: inline-flex; align-items: center; padding: .15rem .25rem; }
+.masthead__search a { display: inline-flex; align-items: center; gap: .38rem; padding: .15rem .25rem; }
 .masthead__search svg { width: 18px; height: 18px; display: block; transition: transform .15s ease; }
 .masthead__search a:hover svg { transform: scale(1.1); }
+.nav-kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.25rem;
+  height: 1.25rem;
+  padding: 0 .28rem;
+  font-family: var(--mono);
+  font-size: .68rem;
+  line-height: 1;
+  color: var(--ink-faint);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, .03);
+  transition: border-color .15s ease, color .15s ease;
+}
+.masthead__search a:hover .nav-kbd,
+.masthead__search.selected a .nav-kbd {
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+.greedy-nav .hidden-links .nav-kbd { display: none; }
+@media (max-width: 720px) {
+  .nav-kbd { display: none; }
+}
 /* ---- Resume PDF (tools/resume-pdf) -------------------------------------
    .resume-print-head is the letterhead of the generated PDF; on screen the
    page's own heading does that job, so it stays hidden. The resume page
@@ -673,5 +756,123 @@ button:focus-visible,
   outline: 2px solid var(--accent);
   outline-offset: 3px;
   border-radius: 3px;
+}
+
+/* ---- Comfortable blog prose measure ----------------------------------- */
+@media screen {
+  .page--post .page__header {
+    margin-bottom: 1.6rem;
+  }
+  .page--post .page__content {
+    line-height: 1.72;
+  }
+  .page--post .page__content > p,
+  .page--post .page__content > ul,
+  .page--post .page__content > ol,
+  .page--post .page__content > blockquote,
+  .page--post .post-pager {
+    max-width: 68ch;
+  }
+}
+
+/* ---- Titled Prev / Next post pager ------------------------------------ */
+footer.page__meta {
+  margin-bottom: 1.8rem;
+}
+.post-pager {
+  clear: both;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid var(--line-soft);
+}
+.post-pager__link {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  padding: .95rem 1.1rem;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius);
+  text-decoration: none !important;
+  transition: border-color .15s ease, background .15s ease;
+}
+.post-pager__link:hover {
+  border-color: var(--accent);
+  background: var(--bg-elev);
+}
+.post-pager__link--next {
+  text-align: right;
+}
+.post-pager__label {
+  font-family: var(--mono);
+  font-size: .72rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.post-pager__title {
+  font-family: var(--display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.35;
+}
+.post-pager__link:hover .post-pager__title {
+  color: var(--accent-ink);
+}
+@media (max-width: 640px) {
+  .post-pager { grid-template-columns: 1fr; }
+  .post-pager__link--next { text-align: left; }
+  .post-pager__spacer { display: none; }
+}
+
+/* ---- Tmux-style status footer ----------------------------------------- */
+.page__footer footer {
+  margin-top: 0;
+  padding: .95rem 1.25rem;
+}
+.status-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem 1.25rem;
+  font-family: var(--mono);
+  font-size: .74rem;
+  letter-spacing: .02em;
+  color: var(--ink-faint);
+}
+.status-footer__left,
+.status-footer__right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem;
+}
+.status-footer__host {
+  color: var(--ink-dim);
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+}
+.status-footer__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent-glow);
+}
+.status-footer__sep { opacity: .45; }
+.status-footer a {
+  color: var(--ink-dim) !important;
+  text-decoration: none;
+  transition: color .15s ease;
+}
+.status-footer a:hover {
+  color: var(--accent) !important;
+  text-decoration: none;
 }
 

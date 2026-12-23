@@ -119,4 +119,26 @@
       }
     });
   }
+
+  // ---- Press '/' to search (focus input on /search/, or navigate there) ----
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+    var t = e.target;
+    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) {
+      return;
+    }
+    var searchInput = document.getElementById('search-input');
+    if (searchInput) {
+      e.preventDefault();
+      searchInput.focus();
+      searchInput.select();
+      return;
+    }
+    var searchLink = document.querySelector('[data-search-link]');
+    if (searchLink && searchLink.href) {
+      e.preventDefault();
+      try { sessionStorage.setItem('jk.focusSearch', '1'); } catch (err) {}
+      window.location.href = searchLink.href;
+    }
+  });
 })();

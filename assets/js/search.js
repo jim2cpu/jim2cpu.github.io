@@ -166,6 +166,10 @@
   try {
     var initial = new URLSearchParams(window.location.search).get('q');
     if (initial) input.value = initial;
+    if (sessionStorage.getItem('jk.focusSearch') === '1') {
+      sessionStorage.removeItem('jk.focusSearch');
+      input.focus();
+    }
   } catch (e) {}
 
   input.addEventListener('focus', load);
