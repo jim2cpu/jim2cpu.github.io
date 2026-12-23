@@ -120,6 +120,6 @@ Individual contributor roles are described on [my early career page](/early-care
 
 **Business Administration Program**, St. Francis Xavier University (1995-1998)
 
-**ITIL Expert Designation** (2009-2013)
+**ITIL Expert Designation**, PeopleCert (2009-2013)
 
 **Board Director**, Atlantic Canada Organization of Research Networks (2016-2021)
