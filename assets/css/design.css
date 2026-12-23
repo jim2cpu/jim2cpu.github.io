@@ -403,6 +403,9 @@ th, td { border-color: var(--line-soft) !important; }
   letter-spacing: .16em;
   text-transform: uppercase;
 }
+.eyebrow-seg {
+  white-space: nowrap;
+}
 .page__eyebrow::before {
   content: "";
   position: absolute;
@@ -766,17 +769,22 @@ button:focus-visible,
   .page--post .page__content > p,
   .page--post .page__content > ul,
   .page--post .page__content > ol,
-  .page--post .page__content > blockquote {
+  .page--post .page__content > blockquote,
+  .page--post .post-pager {
     max-width: 68ch;
   }
 }
 
 /* ---- Titled Prev / Next post pager ------------------------------------ */
+footer.page__meta {
+  margin-bottom: 1.8rem;
+}
 .post-pager {
+  clear: both;
+  width: 100%;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1rem;
-  margin-top: 2.4rem;
   padding-top: 1.6rem;
   border-top: 1px solid var(--line-soft);
 }

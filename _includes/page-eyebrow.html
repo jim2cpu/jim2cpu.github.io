@@ -1,7 +1,7 @@
 {%- assign eyebrow = page.eyebrow -%}
 {%- unless eyebrow -%}
   {%- if page.collection == 'posts' -%}
-    {%- capture eyebrow -%}Stardate {{ page.date | date: "%Y.%j" }} &middot; <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time>{% if page.read_time %} &middot; {% include read-time.html %}{% endif %}{% if page.modified %} &middot; Updated <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%b %-d, %Y" }}</time>{% endif %}{%- endcapture -%}
+    {%- capture eyebrow -%}<span class="eyebrow-seg">Stardate {{ page.date | date: "%Y.%j" }}</span> &middot; <span class="eyebrow-seg"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time></span>{% if page.read_time %} &middot; <span class="eyebrow-seg">{% include read-time.html %}</span>{% endif %}{% if page.modified %} &middot; <span class="eyebrow-seg">Updated <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%b %-d, %Y" }}</time></span>{% endif %}{%- endcapture -%}
   {%- elsif page.url == '/year-archive/' -%}
     {%- capture eyebrow -%}~/log &middot; {{ site.posts.size }} entries{%- endcapture -%}
   {%- elsif page.url == '/cv/' -%}
