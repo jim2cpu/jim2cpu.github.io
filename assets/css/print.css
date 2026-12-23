@@ -100,7 +100,8 @@ body {
 .greedy-nav,
 .resume-download,
 .skip-link,
-.hero__sky {
+.hero__sky,
+.post-pager {
   display: none !important;
 }
 
@@ -170,7 +171,16 @@ body {
 }
 
 /* ---- on resume pages the header block replaces the page's own H1 ---- */
-body.resume-print .page__title {
+body.resume-print .page__title,
+body.resume-print .page__eyebrow {
+  display: none !important;
+}
+body:not(.resume-print) .page__eyebrow {
+  color: #555555 !important;
+  padding-top: 0 !important;
+  margin: 0 0 4pt !important;
+}
+body:not(.resume-print) .page__eyebrow::before {
   display: none !important;
 }
 body:not(.resume-print) .page__title {

@@ -1,25 +1,24 @@
 {% include base_path %}
 
-{% if site.author.github or site.author.bitbucket or site.atom_feed.hide != true %}
-<div class="page__footer-follow">
-  <ul class="social-icons">
-    {% if site.data.ui-text[site.locale].follow_label %}
-      <li><strong>{{ site.data.ui-text[site.locale].follow_label }}</strong></li>
+<div class="status-footer">
+  <div class="status-footer__left">
+    <span class="status-footer__host"><span class="status-footer__dot" aria-hidden="true"></span>jimkirk.org</span>
+    <span class="status-footer__sep" aria-hidden="true">&middot;</span>
+    <span>{{ site.author.location | default: "Halifax" }}, NS</span>
+    <span class="status-footer__sep" aria-hidden="true">&middot;</span>
+    <span>&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}</span>
+  </div>
+  <div class="status-footer__right">
+    {% if site.author.linkedin %}
+      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
+      <span class="status-footer__sep" aria-hidden="true">&middot;</span>
     {% endif %}
-    {% if site.author.github %}
-      <li><a href="https://github.com/{{ site.author.github }}">{% include icon.html name="github" class="icon-pad-right" %}GitHub</a></li>
+    {% if site.author.email %}
+      <a href="mailto:{{ site.author.email }}">Email</a>
+      <span class="status-footer__sep" aria-hidden="true">&middot;</span>
     {% endif %}
-    {% if site.author.bitbucket %}
-      <li><a href="https://bitbucket.org/{{ site.author.bitbucket }}">{% include icon.html name="link" class="icon-pad-right" %}Bitbucket</a></li>
-    {% endif %}
-    {% if site.atom_feed.hide != true %}
-    <li><a href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}">{% include icon.html name="rss" class="icon-pad-right" %}{{ site.data.ui-text[site.locale].feed_label | default: "Feed" }}</a></li>
-    {% endif %}
-  </ul>
-</div>
-{% endif %}
-
-<div class="page__footer-copyright">
-  &copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}<br />
-  Site last updated {{ "now" | date: '%Y-%m-%d' }}
+    <a href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ '/feed.xml' | relative_url }}{% endif %}">RSS</a>
+    <span class="status-footer__sep" aria-hidden="true">&middot;</span>
+    <span class="status-footer__updated">Updated {{ "now" | date: '%Y-%m-%d' }}</span>
+  </div>
 </div>
