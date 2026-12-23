@@ -26,17 +26,11 @@
   src: url("../fonts/inter-700-normal.otf") format("opentype");
 }
 
-/* ---- page box: Letter, 15mm sides, name and page number in the footer ---- */
+/* ---- page box: Letter, 15mm sides, page number in the footer ---- */
 @page {
   size: Letter;
   margin: 12mm 15mm 14mm 15mm;
 
-  @bottom-left {
-    content: string(docname);
-    font-family: "Inter", Arial, Helvetica, sans-serif;
-    font-size: 7.8pt;
-    color: #666;
-  }
   @bottom-right {
     content: "Page " counter(page) " of " counter(pages);
     font-family: "Inter", Arial, Helvetica, sans-serif;
@@ -125,7 +119,7 @@ body {
   display: table;
   width: 100%;
   margin: 0 0 10pt;
-  padding-bottom: 7pt;
+  padding-bottom: 0;
   /* no rule here: the amber marks under the labels are the only section device
      on the page, and a heavier rule up top competed with them */
   border-bottom: 0;
@@ -136,16 +130,15 @@ body {
   vertical-align: middle;
 }
 .resume-print-head__photo {
-  width: 1.15in;
+  width: 1.0in;
   text-align: right;
 }
 .resume-print-head__photo img {
-  width: .92in;
-  height: .92in;
+  width: .80in;
+  height: .80in;
   border-radius: 50%;
 }
 .resume-print-head__name {
-  string-set: docname content(text);
   font-family: "Inter", Arial, Helvetica, sans-serif;
   font-size: 21pt;
   font-weight: 700;
@@ -215,9 +208,12 @@ body:not(.resume-print) .page__title::before {
   color: #6b6b6b;
   border-bottom: 0 !important;
   padding: 0 !important;
-  margin: 18pt 0 3pt !important;
+  margin: 13pt 0 3pt !important;
   break-after: avoid;
   break-inside: avoid;
+}
+.resume-print-head + h2:not(.archive__subtitle) {
+  margin-top: 4pt !important;
 }
 /* the markdown "---" under each heading becomes the amber rule */
 .archive h2:not(.archive__subtitle) + hr {
@@ -263,10 +259,22 @@ body:not(.resume-print) .page__title::before {
   color: #000000;
 }
 /* role line: <p><strong>Title</strong><br><em>dates</em></p>
-   (the em is not the only element child here, which is what separates the
-   date range from an italic word inside a sentence) */
-.archive p > strong:only-child {
-  font-size: 10.3pt;
+   Put the title left and dates flush-right on one line so tenure scans at a
+   glance without burning 11 extra lines across the resume. Scoped to
+   .job__head so Education line breaks and body italics stay untouched. */
+.job__head > p {
+  margin-bottom: 3pt;
+}
+.job__head > p::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+.job__head p > br {
+  display: none;
+}
+.job__head p > strong {
+  font-size: 10.1pt;
   font-weight: 700;
   color: #1a1a1a;
 }
@@ -274,20 +282,24 @@ body:not(.resume-print) .page__title::before {
   font-size: 9.1pt;
   color: #666666;
 }
+.job__head p > em {
+  float: right;
+  font-size: 9.1pt;
+  color: #666666;
+}
 
-/* ---- work experience: one block per role, so a page break never strands a
-        company name at the foot of a page ---- */
+/* ---- work experience: keep each employer/role header with its opening lines,
+        while allowing page breaks inside longer entries so Page 1 does not
+        carry a two-inch blank gap at the bottom ---- */
 section.job {
   margin: 0 0 7.5pt;
 }
-/* the employer line and the role line never split, but the body of an entry
-   may, so a page boundary can fall inside an entry instead of wasting the rest
-   of a page. orphans/widows keep at least two lines either side of the break. */
 .job__head {
   break-inside: avoid;
+  break-after: avoid;
 }
 .job__role {
-  break-inside: avoid;
+  margin: 0 0 6pt;
 }
 section.job > .job__role:last-child {
   margin-bottom: 0;
