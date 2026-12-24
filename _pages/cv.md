@@ -14,9 +14,7 @@ redirect_from:
 
 ## Personal Profile
 ---
-Focused and enthusiastic executive with a proven ability to deliver results on complex change initiatives. Positive
-and transparent leader who connects with business and technology professionals. A lover of technology who
-understands how to securely implement at scale, in alignment with strategy and best practices.
+Hands-on executive with 20+ years leading enterprise IT operations, cloud modernization, and organizational change across public and private sectors. Straightforward, people-first leader who connects equally well with boards, business leaders, and technical teams to deliver secure technology that actually gets adopted.
 
 For greater insight into my leadership and performance, review [my portfolio](https://jimkirk.org/portfolio).
 
@@ -28,33 +26,33 @@ For greater insight into my leadership and performance, review [my portfolio](ht
 **AVP, Customer Experience & Solution Operations**  
 *January 2025 to Present*
 
-Selected to lead the delivery of Maximus Canada's enabling technology. Providing leadership to our Customer Experience, Enterprise Platforms and Service Desk teams. Playing a leadership role in the application of AI as a productivity enhancer _and_ as innovation to optimize the customer journey. Key Accomplishments:
+Lead Maximus Canada's enabling technology across Customer Experience, Enterprise Platforms, and Service Desk teams. Direct the adoption of AI both to boost workforce productivity _and_ to improve the customer experience. Key Accomplishments:
 
-  * Enabled the successful launch of Maximus Canada's first SaaS application, Medigent-as-a-Service. Built on an enterprise-grade Azure Landing Zone aligned with Microsoft's Cloud Adoption and Azure Well-Architected Frameworks, the platform is secure and scalable and ready to support SaaS growth and customer expansion. 
-  * Executed modernization of national network, reducing circuit costs by $230K annually and strengthening security through the implementation of zero trust principles.
-  * Implemented Microsoft 365 Copilot and Cowork enterprise-wide. Sustained a 98% adoption rate among knowledge workers and created $550K in ai-assisted value in the first year.
+* Built the secure, scalable Azure Landing Zone (aligned with Microsoft's Cloud Adoption and Azure Well-Architected Frameworks) that enabled the launch of Maximus Canada's first SaaS application, Medigent-as-a-Service.
+* Modernized the national network, cutting annual circuit costs by $230K while strengthening security with zero-trust principles.
+* Deployed Microsoft 365 Copilot and Cowork enterprise-wide, sustaining 98% adoption among knowledge workers and generating $550K in first-year AI-assisted value.
 
 [**INFO-TECH RESEARCH GROUP**](https://www.infotech.com/)  
 
 **Executive Counselor**  
 *September 2021 to December 2024*
 
-Trusted advisor to Canadian Public Sector IT leaders, driving strategic growth and operational excellence across a 30+ account portfolio ($3.5M USD revenue). Partnered with sales and delivery teams to ensure high client retention and in-account growth. Key Accomplishments:
+Advised Canadian public-sector CIOs and IT leaders across a 30+ account portfolio ($3.5M USD), partnering with sales and delivery teams to drive client retention and account growth. Key Accomplishments:
 
-* Authored and published high-impact industry research on critical executive themes, including Change Leadership, Burnout, Cost Optimization, and Governance.
-* Collaborated with core research on the development of new and updated research in the areas of Infrastructure & Operations, Service Management, Identity Management, and FinOps.
-* Earned the "Presidents Club" distinction in both 2022 and 2024 for consistently exceeding aggressive year-over-year growth targets.  
+* Published industry research for IT executives on change leadership, burnout, cost optimization, and governance.
+* Shaped core research across Infrastructure & Operations, Service Management, Identity Management, and FinOps.
+* Earned President's Club recognition in 2022 and 2024 for exceeding year-over-year growth targets.
 
 [**NOVA SCOTIA COMMUNITY COLLEGE**](https://www.nscc.ca/)
 
 **Director, Digital Innovation & Technology**  
 *June 2016 to August 2021*
 
-Transformed the IT department into a strategic innovation hub, aligning technology services with the College’s long-term objectives. Led a multidisciplinary team of 86 staff and managed a $13M annual budget. Key Accomplishments:
+Directed NSCC's IT department (86 staff, $13M annual budget), shifting technology from a back-office support group into a partner in academic and institutional modernization. Key Accomplishments:
 
-* Developed a Cloud ERP / Student Information System strategy and roadmap to inform Board of Governors approval for multi-year digitization program.
-* Developed and executed a multi-year network and data center strategy aimed at reducing the College's reliance on a single provider, while balancing investment in cloud services and owned/operated hosting facilities.
-* Led the enterprise-wide migration to Microsoft 365, fundamentally changing campus communication and collaboration while also enabling online program delivery.
+* Led the technology pivot from almost entirely in-person instruction to 100% online delivery within weeks of the COVID-19 shutdown, built on an enterprise-wide Microsoft 365 migration completed in February 2020.
+* Delivered a Cloud ERP and Student Information System roadmap supporting Board of Governors approval for a multi-year digitization program.
+* Executed a multi-year network and data center strategy that reduced single-provider risk while balancing cloud services with College-owned hosting.
 
 [**HALIFAX REGIONAL MUNICIPALITY**](https://www.halifax.ca/)
 
