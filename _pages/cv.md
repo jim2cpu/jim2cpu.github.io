@@ -30,9 +30,9 @@ For greater insight into my leadership and performance, review [my portfolio](ht
 
 Selected to lead the delivery of Maximus Canada's enabling technology. Providing leadership to our Customer Experience, Enterprise Platforms and Service Desk teams. Playing a leadership role in the application of AI as a productivity enhancer _and_ as innovation to optimize the customer journey. Key Accomplishments:
 
+  * Enabled the successful launch of Maximus Canada's first SaaS application, Medigent-as-a-Service. Built on an enterprise-grade Azure Landing Zone aligned with Microsoft's Cloud Adoption and Azure Well-Architected Frameworks, the platform is secure and scalable and ready to support SaaS growth and customer expansion. 
   * Executed modernization of national network, reducing circuit costs by $230K annually and strengthening security through the implementation of zero trust principles.
-  * Led the enterprise-wide deployment of Microsoft 365 Copilot, architecting a comprehensive training framework that secured a 98% sustained adoption rate across the knowledge worker population.
-  * Delivered corporate PC refresh project featuring Microsoft Surface, Intune, and Autopilot V2. Creating a positive employee experience was a core objective resulting in a 99% successful deployment rate with an average setup time of 15 minutes.
+  * Implemented Microsoft 365 Copilot and Cowork enterprise-wide. Sustained a 98% adoption rate among knowledge workers and created $550K in ai-assisted value in the first year.
 
 [**INFO-TECH RESEARCH GROUP**](https://www.infotech.com/)  
 
