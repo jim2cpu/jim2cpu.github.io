@@ -14,7 +14,7 @@ redirect_from:
 
 ## Personal Profile
 ---
-Hands-on executive with 20+ years leading enterprise IT operations, cloud modernization, and organizational change across public and private sectors. Straightforward, people-first leader who connects equally well with boards, business leaders, and technical teams to deliver secure technology that actually gets adopted.
+Hands-on executive with 20+ years leading enterprise IT operations, cloud modernization, and organizational change across public and private sectors. Straightforward, people-first leader who connects equally well with boards, business leaders, and technical teams to deliver secure solutions that actually get adopted.
 
 For greater insight into my leadership and performance, review [my portfolio](https://jimkirk.org/portfolio).
 
