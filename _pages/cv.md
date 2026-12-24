@@ -37,7 +37,7 @@ Lead Maximus Canada's enabling technology across Customer Experience, Enterprise
 **Executive Counselor**  
 *September 2021 to December 2024*
 
-Advised Canadian public-sector CIOs and IT leaders across a 30+ account portfolio ($3.5M USD), partnering with sales and delivery teams to drive client retention and account growth. Key Accomplishments:
+Advised Canadian public-sector CIOs and IT leaders across a 30+ account portfolio ($3.5M USD annual revenue), partnering with sales and delivery teams to drive client retention and account growth. Key Accomplishments:
 
 * Published industry research for IT executives on change leadership, burnout, cost optimization, and governance.
 * Selected for Info-Tech's Executive Council, an advisory body consulted by senior leadership on proposed business, product, and service changes prior to development and launch.
@@ -48,7 +48,7 @@ Advised Canadian public-sector CIOs and IT leaders across a 30+ account portfoli
 **Director, Digital Innovation & Technology**  
 *June 2016 to August 2021*
 
-Directed NSCC's IT department (86 staff, $13M annual budget), shifting technology from a back-office support group into a partner in academic and institutional modernization. Key Accomplishments:
+Directed NSCC's IT department (86 staff, $13M annual budget), shifting technology from a back-office support function into a partner in academic and institutional modernization. Key Accomplishments:
 
 * Led the technology pivot from almost entirely in-person instruction to 100% online delivery within weeks of the COVID-19 shutdown, built on an enterprise-wide Microsoft 365 migration completed in February 2020.
 * Delivered a Cloud ERP and Student Information System roadmap supporting Board of Governors approval for a multi-year digitization program.
