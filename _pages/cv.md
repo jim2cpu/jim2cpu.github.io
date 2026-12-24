@@ -40,7 +40,7 @@ Lead Maximus Canada's enabling technology across Customer Experience, Enterprise
 Advised Canadian public-sector CIOs and IT leaders across a 30+ account portfolio ($3.5M USD), partnering with sales and delivery teams to drive client retention and account growth. Key Accomplishments:
 
 * Published industry research for IT executives on change leadership, burnout, cost optimization, and governance.
-* Shaped core research across Infrastructure & Operations, Service Management, Identity Management, and FinOps.
+* Selected for Info-Tech's Executive Council, an advisory body consulted by senior leadership on proposed business, product, and service changes prior to development and launch.
 * Earned President's Club recognition in 2022 and 2024 for exceeding year-over-year growth targets.
 
 [**NOVA SCOTIA COMMUNITY COLLEGE**](https://www.nscc.ca/)
@@ -52,7 +52,7 @@ Directed NSCC's IT department (86 staff, $13M annual budget), shifting technolog
 
 * Led the technology pivot from almost entirely in-person instruction to 100% online delivery within weeks of the COVID-19 shutdown, built on an enterprise-wide Microsoft 365 migration completed in February 2020.
 * Delivered a Cloud ERP and Student Information System roadmap supporting Board of Governors approval for a multi-year digitization program.
-* Executed a multi-year network and data center strategy that reduced single-provider risk while balancing cloud services with College-owned hosting.
+* Established NSCC's Information Security Program on the ISO/IEC 27000 framework, introducing formal security policy, awareness training, multi-factor authentication, and third-party threat risk assessments.
 
 [**HALIFAX REGIONAL MUNICIPALITY**](https://www.halifax.ca/)
 
@@ -89,11 +89,11 @@ Relocated to Nova Scotia after being selected to drive cultural change and IT se
 **Senior Manager, OPS IT Service Desk**  
 *September 2007 to January 2011*
 
-Finalized the build and operation of Ontario's enterprise IT Service Desk supporting 68,000 employees across four locations (170 staff, $18M budget, $20/call). Also tapped to lead two concurrent interim portfolios:
+Consolidated eight legacy service desks into Ontario's enterprise IT Service Desk supporting 68,000 employees across four locations (170 staff, $18M budget, $20/call), delivering $8M in annual savings. Also tapped to lead two concurrent interim portfolios:
 
 * **Best Practice Office** *August 2009 to August 2010*
 
-  Led 35 staff ($5M budget) advancing ITSM best practices and continual improvement across Ontario's 1,300-staff infrastructure division.
+  Led 35 staff ($5M budget) across Ontario's 1,300-staff infrastructure division, lifting SLA compliance 84% and delivering a $1.6M asset and configuration program enabling $100M+ in annual billing.
 
 * **Service Order Management** *August 2008 to July 2009*
 
@@ -118,3 +118,5 @@ Individual contributor roles are described on [my early career page](/early-care
 **ITIL Expert Designation**, PeopleCert (2009-2013)
 
 **Board Director**, Atlantic Canada Organization of Research Networks (2016-2021)
+
+**Member, Cybersecurity Advisory Committee**, CANARIE (2020-2021)
