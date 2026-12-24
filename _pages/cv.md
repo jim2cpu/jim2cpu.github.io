@@ -93,7 +93,7 @@ Consolidated eight legacy service desks into Ontario's enterprise IT Service Des
 
 * **Best Practice Office** *August 2009 to August 2010*
 
-  Led 35 staff ($5M budget) across Ontario's 1,300-staff infrastructure division, lifting SLA compliance 84% and delivering a $1.6M asset and configuration program enabling $100M+ in annual billing.
+  Led 35 staff ($5M budget) advancing ITSM best practices across Ontario's 1,300-staff infrastructure division, lifting SLA compliance 84% and delivering a $1.6M asset and configuration program enabling $100M+ in annual billing.
 
 * **Service Order Management** *August 2008 to July 2009*
 
