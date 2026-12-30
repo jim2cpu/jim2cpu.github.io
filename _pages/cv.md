@@ -111,9 +111,9 @@ Individual contributor roles are described on [my early career page](/early-care
 ## Education, Credentials & Governance
 ---
 
-**Computer/Network Technician Diploma**, Computer Training Institute (1999-2000)
+**Computer/Network Technician**, Computer Training Institute, Diploma (1999-2000)
 
-**Business Administration Program**, St. Francis Xavier University (1995-1998)
+**Bachelor of Business Administration**, St. Francis Xavier University, 3 Years Completed (1995-1998)
 
 **ITIL Expert Designation**, PeopleCert (2009-2013)
 
